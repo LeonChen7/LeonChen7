@@ -1,7 +1,7 @@
 
 
 ### About
-CS & Statistics junior @ UIUC, interested in scalable systems and AI/ML. Always open to connecting and collaborating—feel free to reach out!
+CS & Stats @ UIUC. I'm interested in building data pipelines, post-training workflows, AI applications that solve real-world problems. Open to research collaborations and industry opportunities.
 
 ### Interests
 - LLM Agent Memory & Continual Learning
